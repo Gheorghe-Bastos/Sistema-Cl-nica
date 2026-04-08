@@ -1,0 +1,18 @@
+@import "tailwindcss";
+@import "@nuxt/ui";
+
+@theme static {
+
+  --color-vermelho-50: #fdf2f2;
+  --color-vermelho-100: #fbe3e3;
+  --color-vermelho-200: #f7c7c7;
+  --color-vermelho-300: #f19f9f;
+  --color-vermelho-400: #d40000;
+  --color-vermelho-500: #b30000;
+  --color-vermelho-600: #a40000;
+  --color-vermelho-700: #940000;
+  --color-vermelho-800: #7b0000;
+  --color-vermelho-900: #610202;
+  --color-vermelho-950: #430000;
+  
+}
